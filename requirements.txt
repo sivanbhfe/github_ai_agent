@@ -1,6 +1,8 @@
 python-dotenv
 requests
 langchain
+langchain.tools
 langchain-astradb
 langchain-openai
 langchainhub
+sentence-transformers
