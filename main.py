@@ -11,7 +11,6 @@ from langchain_astradb import AstraDBVectorStore
 # from langchain.tools import create_retriever_tool
 # from langchain import hub
 from github import fetch_github_issues
-
 load_dotenv()
 
 def connect_to_vstore():
